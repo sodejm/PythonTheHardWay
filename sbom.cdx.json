@@ -1,0 +1,122 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "application:PythonTheHardWay",
+      "name": "PythonTheHardWay",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sodejm/PythonTheHardWay"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "file:ex1.py",
+          "name": "ex1.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "1cfadd7aa370b39e36dbf02db5e87ec11f6e23f46311d2df7365c8f24009e5d2"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:ex2.py",
+          "name": "ex2.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "1c8087f805baca13d9d88323a7e1be3bd6c7a335449ef6f4b2d2a5a85cdb6536"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:ex3.py",
+          "name": "ex3.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "77514dbfecb24997bc416a55ecc6438719b89ea88566ce52332ab28de885a299"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:ex4.py",
+          "name": "ex4.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "9f3dd1e2c9ab3d051b2aa2348a34c9f7f7b114efbef57842b652df0d244119d2"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:ex5.py",
+          "name": "ex5.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "771a463ed280a1151100cd727ed22e931c648095f7d32145fb7a5f5f8198f8b7"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:ex6.py",
+          "name": "ex6.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "77441c5ff3cb1c1950a03c3b3af29dfef539f134b0c5e75f752f066835e0a444"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:ex7.py",
+          "name": "ex7.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "907c03866878a354a32916b8d205943bf2e76e14a270ad943da70b702a58b1b1"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:ex8.py",
+          "name": "ex8.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "7753deb1786a181aa0fafc70661c4b6d5004a71c5b8f535dc74a92cd18e9d168"
+            }
+          ]
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "PythonTheHardWay:required-runtime",
+        "value": "Python 2 (externally provided, unpinned)"
+      }
+    ]
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "application:PythonTheHardWay",
+      "dependsOn": []
+    }
+  ]
+}
